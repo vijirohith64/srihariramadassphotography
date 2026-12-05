@@ -102,7 +102,14 @@ export function Footer({ config }: { config: SiteConfig }) {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#292929] pt-8 text-xs text-[#686868] sm:flex-row sm:items-center">
           <p>{config.footer_text}</p>
-          <p className="tracking-wider uppercase">Fine-Art Visual Archive</p>
+          <a
+            href="https://www.instagram.com/rohith_exe/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="tracking-wider uppercase transition-colors hover:text-white"
+          >
+            Developed by Rohith
+          </a>
         </div>
       </div>
     </footer>
